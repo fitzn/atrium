@@ -1,3 +1,5 @@
+
+
 Atrium -- Steganography with JPEGs
 =====================================
 
@@ -34,7 +36,7 @@ in an image's perceived visual content, rather than its RGB pixels.
 Atrium embeds a secret text message into a JPEG
 by modulating the quantized values of the underlying [DCT][dct] coefficients
 to achieve parity with bits in the message.
-This makes Atrium resistent to JPEG's lossy format.
+This makes Atrium resistant to JPEG's lossy format.
 
 Additionally, human eyes cannot detect small visual changes -
 in fact, that is what JPEG is exploiting in the first place -
@@ -160,4 +162,3 @@ Thanks for checking it out.
 [ball]: https://github.com/fitzn/atrium/blob/master/src/test/resources/images/ball.jpg
 [post]: https://www.instagram.com/p/BWY0LHhAbkx/
 [maven]: https://maven.apache.org/
-
